@@ -87,7 +87,7 @@ function list(){
 }
 function categories(rows){return [...new Set(rows.map(([k])=>group(k)))].join('、')}
 function warning(){
- if(app==='hola')body('学习口令和自定义服务地址不会复制。请在新站的学习伙伴设置中重新连接。')
+ if(app==='hola')body('学习口令和自定义服务地址不会复制。Luna 对话暂在原站使用。')
  if(app==='fit')body('只复制你选择的记录。离线模型请在新站重新保存。')
 }
 function manual(title){
